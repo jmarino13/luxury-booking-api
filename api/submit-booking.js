@@ -64,10 +64,13 @@ export default async function handler(req, res) {
      * Convert tracked referral codes into readable names.
      * Add future referral partners to this list.
      */
-    const referralNames = {
-      "jesse-metcalfe": "Jesse Metcalfe",
-      "fit-responder": "Fit Responder"
-    };
+const referralNames = {
+  "jesse-metcalfe": "Jesse Metcalfe",
+  "fit-responder": "Fit Responder",
+  "sophia-prana": "Sophia Prana",
+  "karmel-franklin": "Karmel Franklin"
+  "authentic-aesthetics": "Authentic Aesthetics"
+};
 
     /*
      * Build the referral note stored in Boulevard.
