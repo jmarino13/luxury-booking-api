@@ -68,7 +68,7 @@ const referralNames = {
   "jesse-metcalfe": "Jesse Metcalfe",
   "fit-responder": "Fit Responder",
   "sophia-prana": "Sophia Prana",
-  "karmel-franklin": "Karmel Franklin"
+  "karmel-franklin": "Karmel Franklin",
   "authentic-aesthetics": "Authentic Aesthetics"
 };
 
