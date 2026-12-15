@@ -70,7 +70,9 @@ const referralNames = {
   "sophia-prana": "Sophia Prana",
   "karmel-franklin": "Karmel Franklin",
   "authentic-aesthetics": "Authentic Aesthetics",
-  "influencer-pool": "Influencer Pool"
+  "influencer-pool": "Influencer Pool",
+  "vonte-spa": "Vonte Spa",
+  "meta-marketing": "Meta Marketing"
 };
 
     /*
