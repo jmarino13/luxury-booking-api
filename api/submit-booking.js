@@ -69,7 +69,8 @@ const referralNames = {
   "fit-responder": "Fit Responder",
   "sophia-prana": "Sophia Prana",
   "karmel-franklin": "Karmel Franklin",
-  "authentic-aesthetics": "Authentic Aesthetics"
+  "authentic-aesthetics": "Authentic Aesthetics",
+  "influencer-pool": "Influencer Pool"
 };
 
     /*
